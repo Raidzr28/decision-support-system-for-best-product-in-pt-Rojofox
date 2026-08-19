@@ -1,0 +1,16 @@
+# Kredensial & konfigurasi lokal
+includes/db.php
+.env
+.env.*
+
+# Seed akun (bcrypt hash + password default)
+database_users.sql
+
+# Backup, log, sampah
+*.bak
+*.log
+*.tmp
+*.swp
+vendor/
+Thumbs.db
+.DS_Store
